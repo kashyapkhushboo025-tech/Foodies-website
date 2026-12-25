@@ -1,0 +1,405 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOODIES | Premium Food Delivery</title>
+    <meta name="description" content="Order delicious food online with FOODIES.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <a href="#home" class="logo">FOOD<span>IES</span><i>.</i></a>
+
+    <nav id="navigation">
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#menu">Our Menu</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <div class="nav-actions">
+        <button class="icon-btn" id="searchToggle" aria-label="Search">⌕</button>
+        <button class="cart-btn" id="openCart">🛒 <span>Cart</span>
+            <b id="cartCount">0</b>
+        </button>
+        <button class="login-btn" id="openLogin">Sign In</button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+    </div>
+</header>
+
+<!-- SEARCH BAR -->
+<div class="search-bar" id="searchBar">
+    <input type="search" id="searchInput" placeholder="Search pizza, burger, biryani...">
+    <button id="searchClose">✕</button>
+</div>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="eyebrow">✦ FRESH FOOD · FRESH MOOD</span>
+
+        <h1>Good Food.<br><span>Good Mood.</span></h1>
+
+        <p>
+            Discover delicious flavours, freshly prepared meals
+            and happiness delivered straight to your doorstep.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#menu" class="primary-btn">Explore Menu <span>→</span></a>
+            <a href="#about" class="text-btn">Discover More ↗</a>
+        </div>
+
+        <div class="hero-stats">
+            <div><strong>4.9★</strong><small>Customer Rating</small></div>
+            <div><strong>30 min</strong><small>Fast Delivery</small></div>
+            <div><strong>100%</strong><small>Fresh Food</small></div>
+        </div>
+    </div>
+
+    
+<div class="hero-visual">
+    <div class="hero-circle"></div>
+
+    <div class="hero-slider">
+        <img class="hero-slide active"
+             src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1000"
+             alt="Pizza">
+
+        <img class="hero-slide"
+             src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1000"
+             alt="Burger">
+
+        <img class="hero-slide"
+             src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=1000"
+             alt="Biryani">
+
+        <img class="hero-slide"
+             src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=1000"
+             alt="Dessert">
+
+        <img class="hero-slide"
+             src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=1000"
+             alt="Drinks">
+    </div>
+
+    <div class="floating-card">
+        <span>🔥</span>
+        <div>
+            <strong id="slideTitle">Delicious Pizza</strong>
+            <small>Freshly Prepared</small>
+        </div>
+    </div>
+
+    <div class="hero-label">MADE WITH LOVE ♥</div>
+
+    <div class="slider-dots">
+        <button class="slider-dot active" data-slide="0"></button>
+        <button class="slider-dot" data-slide="1"></button>
+        <button class="slider-dot" data-slide="2"></button>
+        <button class="slider-dot" data-slide="3"></button>
+        <button class="slider-dot" data-slide="4"></button>
+    </div>
+</div>
+
+    </div>
+</section>
+
+<!-- BENEFITS -->
+<section class="benefits">
+    <div><span>🚀</span><strong>Fast Delivery</strong><small>At your doorstep</small></div>
+    <div><span>🥗</span><strong>Fresh Ingredients</strong><small>Quality you trust</small></div>
+    <div><span>👨‍🍳</span><strong>Expert Chefs</strong><small>Made with passion</small></div>
+    <div><span>💳</span><strong>Easy Ordering</strong><small>Simple checkout</small></div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="section" id="categories">
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">EXPLORE OUR MENU</span>
+            <h2>What's on your <span>mind?</span></h2>
+        </div>
+        <a href="#menu" class="view-link">View All →</a>
+    </div>
+
+    <div class="category-list">
+        <button class="category active" data-category="All">
+            <img src="https://images.unsplash.com/photo-1546549032-9571cd6b27df?w=200" alt="">
+            <span>All Foods</span>
+        </button>
+        <button class="category" data-category="Pizza">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=200" alt="">
+            <span>Pizza</span>
+        </button>
+        <button class="category" data-category="Burger">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=200" alt="">
+            <span>Burger</span>
+        </button>
+        <button class="category" data-category="Biryani">
+            <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=500" alt="Biryani">
+            <span>Biryani</span>
+        </button>
+        <button class="category" data-category="Dessert">
+            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=200" alt="">
+            <span>Desserts</span>
+        </button>
+        <button class="category" data-category="Drinks">
+            <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=200" alt="">
+            <span>Drinks</span>
+        </button>
+    </div>
+</section>
+
+<!-- MENU -->
+<section class="section menu-section" id="menu">
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">OUR SPECIAL SELECTION</span>
+            <h2>Popular <span>Dishes</span></h2>
+            <p class="section-subtitle">Handpicked favourites, made fresh just for you.</p>
+        </div>
+    </div>
+
+    <div class="menu-toolbar">
+        <div class="filter-buttons">
+            <button class="filter active" data-category="All">All</button>
+            <button class="filter" data-category="Pizza">Pizza</button>
+            <button class="filter" data-category="Burger">Burger</button>
+            <button class="filter" data-category="Biryani">Biryani</button>
+            <button class="filter" data-category="Dessert">Dessert</button>
+            <button class="filter" data-category="Drinks">Drinks</button>
+        </div>
+        <span class="result-count" id="resultCount"></span>
+    </div>
+
+    <div class="food-grid" id="foodGrid">
+
+        <article class="food-card" data-name="Cheese Pizza" data-category="Pizza">
+            <div class="food-image">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600" alt="Cheese Pizza">
+                <span class="food-tag">BESTSELLER</span>
+            </div>
+            <div class="food-details">
+                <div class="food-title"><h3>Cheese Pizza</h3><span>⭐ 4.9</span></div>
+                <p>Classic pizza loaded with fresh cheese.</p>
+                <div class="food-bottom"><strong>₹199</strong><button class="add-btn" data-name="Cheese Pizza" data-price="199">+ Add</button></div>
+            </div>
+        </article>
+
+        <article class="food-card" data-name="Classic Burger" data-category="Burger">
+            <div class="food-image">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600" alt="Classic Burger">
+                <span class="food-tag">POPULAR</span>
+            </div>
+            <div class="food-details">
+                <div class="food-title"><h3>Classic Burger</h3><span>⭐ 4.8</span></div>
+                <p>Juicy burger with fresh vegetables.</p>
+                <div class="food-bottom"><strong>₹149</strong><button class="add-btn" data-name="Classic Burger" data-price="149">+ Add</button></div>
+            </div>
+        </article>
+
+        <article class="food-card" data-name="Special Biryani" data-category="Biryani">
+            <div class="food-image">
+                <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=500" alt="Special Biryani">
+                <span class="food-tag">CHEF'S PICK</span>
+            </div>
+            <div class="food-details">
+                <div class="food-title"><h3>Special Biryani</h3><span>⭐ 4.9</span></div>
+                <p>Rich aromatic rice with delicious spices.</p>
+                <div class="food-bottom"><strong>₹249</strong><button class="add-btn" data-name="Special Biryani" data-price="249">+ Add</button></div>
+            </div>
+        </article>
+
+        <article class="food-card" data-name="Chocolate Dessert" data-category="Dessert">
+            <div class="food-image">
+                <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600" alt="Chocolate Dessert">
+                <span class="food-tag">SWEET PICK</span>
+            </div>
+            <div class="food-details">
+                <div class="food-title"><h3>Chocolate Dessert</h3><span>⭐ 4.7</span></div>
+                <p>Delicious sweet treat for your cravings.</p>
+                <div class="food-bottom"><strong>₹99</strong><button class="add-btn" data-name="Chocolate Dessert" data-price="99">+ Add</button></div>
+            </div>
+        </article>
+
+        <article class="food-card" data-name="Veg Supreme Pizza" data-category="Pizza">
+            <div class="food-image">
+                <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=600" alt="Veg Pizza">
+            </div>
+            <div class="food-details">
+                <div class="food-title"><h3>Veg Supreme Pizza</h3><span>⭐ 4.8</span></div>
+                <p>Loaded with fresh veggies and cheese.</p>
+                <div class="food-bottom"><strong>₹229</strong><button class="add-btn" data-name="Veg Supreme Pizza" data-price="229">+ Add</button></div>
+            </div>
+        </article>
+
+        <article class="food-card" data-name="Double Cheese Burger" data-category="Burger">
+            <div class="food-image">
+                <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=600" alt="Double Cheese Burger">
+            </div>
+            <div class="food-details">
+                <div class="food-title"><h3>Double Cheese Burger</h3><span>⭐ 4.9</span></div>
+                <p>Double cheese and delicious flavours.</p>
+                <div class="food-bottom"><strong>₹189</strong><button class="add-btn" data-name="Double Cheese Burger" data-price="189">+ Add</button></div>
+            </div>
+        </article>
+
+        <article class="food-card" data-name="Veg Biryani" data-category="Biryani">
+            <div class="food-image">
+                <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=600" alt="Veg Biryani">
+            </div>
+            <div class="food-details">
+                <div class="food-title"><h3>Veg Biryani</h3><span>⭐ 4.6</span></div>
+                <p>Fragrant rice with fresh vegetables.</p>
+                <div class="food-bottom"><strong>₹179</strong><button class="add-btn" data-name="Veg Biryani" data-price="179">+ Add</button></div>
+            </div>
+        </article>
+
+        <article class="food-card" data-name="Fresh Mocktail" data-category="Drinks">
+            <div class="food-image">
+                <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=600" alt="Fresh Mocktail">
+            </div>
+            <div class="food-details">
+                <div class="food-title"><h3>Fresh Mocktail</h3><span>⭐ 4.7</span></div>
+                <p>Refreshing chilled fruit drink.</p>
+                <div class="food-bottom"><strong>₹89</strong><button class="add-btn" data-name="Fresh Mocktail" data-price="89">+ Add</button></div>
+            </div>
+        </article>
+    </div>
+
+    <p id="noResults" class="no-results" hidden>No food found. Try another search.</p>
+</section>
+
+<!-- OFFER BANNER -->
+<section class="offer-section">
+    <div class="offer-content">
+        <span>LIMITED TIME OFFER</span>
+        <h2>Delicious Moments.<br>Better Prices.</h2>
+        <p>Enjoy a special 20% discount on your food order.</p>
+        <a href="#menu" class="primary-btn">Order Now →</a>
+    </div>
+    <div class="offer-art">20<span>%<small>OFF</small></span></div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about-section" id="about">
+    <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800" alt="Freshly prepared food">
+    </div>
+    <div class="about-content">
+        <span class="eyebrow">OUR STORY</span>
+        <h2>Food is our passion.<br><span>Quality is our promise.</span></h2>
+        <p>FOODIES brings your favourite flavours together in one place. We believe every meal should be fresh, delicious and memorable.</p>
+        <div class="about-points">
+            <p>✓ Carefully selected ingredients</p>
+            <p>✓ Delicious meals prepared fresh</p>
+            <p>✓ Simple and convenient ordering</p>
+        </div>
+        <a href="#menu" class="primary-btn">Explore Food →</a>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+    <span class="eyebrow">WE'D LOVE TO HEAR FROM YOU</span>
+    <h2>Let's talk about <span>food!</span></h2>
+    <p>Have a question? Get in touch with our team.</p>
+    <a href="mailto:support@foodies.example" class="primary-btn">Contact Us →</a>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-top">
+        <div><a href="#home" class="logo">FOOD<span>IES</span><i>.</i></a>
+            <p>Good food, good mood, delivered with love.</p>
+        </div>
+        <div><h4>Explore</h4><a href="#home">Home</a><a href="#menu">Our Menu</a><a href="#about">About Us</a></div>
+        <div><h4>Contact</h4><p>support@foodies.example</p><p>India</p></div>
+    </div>
+    <div class="footer-bottom">© 2026 FOODIES. College Project Demo. All Rights Reserved.</div>
+</footer>
+
+<!-- CART MODAL -->
+<div class="modal-overlay" id="cartModal">
+    <div class="modal cart-modal">
+        <button class="modal-close" data-close="cartModal">×</button>
+        <span class="eyebrow">YOUR SELECTION</span>
+        <h2>Your Cart</h2>
+        <div id="cartItems"></div>
+        <div class="cart-summary">
+            <p>Subtotal <strong id="subtotal">₹0</strong></p>
+            <p>Delivery <strong id="deliveryFee">₹0</strong></p>
+            <p class="grand-total">Total <strong id="cartTotal">₹0</strong></p>
+        </div>
+        <button class="primary-btn full-btn" id="checkoutBtn">Proceed to Checkout →</button>
+    </div>
+</div>
+
+<!-- LOGIN MODAL -->
+<div class="modal-overlay" id="loginModal">
+    <div class="modal">
+        <button class="modal-close" data-close="loginModal">×</button>
+        <span class="eyebrow">WELCOME TO FOODIES</span>
+        <h2 id="loginTitle">Sign In</h2>
+        <form id="loginForm">
+            <label>Your Name</label>
+            <input type="text" id="customerName" placeholder="Enter your name" required>
+            <label>Email Address</label>
+            <input type="email" id="customerEmail" placeholder="Enter your email" required>
+            <button class="primary-btn full-btn" type="submit">Continue →</button>
+        </form>
+        <p class="demo-note">Demo login only. No password or real account is created.</p>
+    </div>
+</div>
+
+<!-- CHECKOUT MODAL -->
+<div class="modal-overlay" id="checkoutModal">
+    <div class="modal">
+        <button class="modal-close" data-close="checkoutModal">×</button>
+        <span class="eyebrow">ALMOST THERE</span>
+        <h2>Delivery Details</h2>
+        <form id="checkoutForm">
+            <label>Full Name</label>
+            <input id="deliveryName" type="text" required placeholder="Your full name">
+            <label>Mobile Number</label>
+            <input id="deliveryPhone" type="tel" required pattern="[0-9]{10}" maxlength="10" placeholder="10 digit mobile number">
+            <label>Delivery Address</label>
+            <textarea id="deliveryAddress" required placeholder="House number, street, city, PIN code"></textarea>
+            <label>Payment Method</label>
+            <select id="paymentMethod">
+                <option value="Cash on Delivery">Cash on Delivery (Demo)</option>
+                <option value="Online Payment (Demo)">Online Payment (Demo)</option>
+            </select>
+            <button class="primary-btn full-btn" type="submit">Place Order →</button>
+        </form>
+        <p class="demo-note">No real payment will be collected.</p>
+    </div>
+</div>
+
+<!-- SUCCESS MODAL -->
+<div class="modal-overlay" id="successModal">
+    <div class="modal success-modal">
+        <div class="success-icon">✓</div>
+        <span class="eyebrow">ORDER CONFIRMED</span>
+        <h2>Thank You!</h2>
+        <p id="successMessage">Your demo order has been placed.</p>
+        <button class="primary-btn full-btn" id="finishOrder">Continue Shopping</button>
+    </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+</body>
+</html>
